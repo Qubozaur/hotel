@@ -1,6 +1,6 @@
 # RoomBook API
 
-![CI](https://github.com/<your-github-username>/roombook-api/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/Qubozaur/hotel/actions/workflows/ci.yml/badge.svg)](https://github.com/Qubozaur/hotel/actions/workflows/ci.yml)
 
 REST API for booking meeting rooms. The core problem it solves is the one every
 booking system has: **two people must never get the same room at the same time**,
